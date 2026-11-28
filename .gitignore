@@ -33,3 +33,16 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# OS Files (Just in case)
+.DS_Store
+Thumbs.db
+
+# Local Environment Secrets (If I'm adding API keys later)
+.env
+
+# Test Audio Folder
+/test_msuic/
+
+
+
