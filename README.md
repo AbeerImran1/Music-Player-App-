@@ -34,6 +34,13 @@ It leverages **AndroidX Media3 (ExoPlayer)** for robust background playback and 
    git clone https://github.com/AbeerImran1/Pulse-Music-Player.git
 
 
+### DISCLAIMER
+One thing to watch out for as a Music Player:
+If you download test MP3s (or WAVs) to use while developing the app, do not put them in your Git repository unless they are tiny, royalty-free test files placed specifically in the res/raw or assets folder.
+
+If you have a folder on your PC where you are collecting test music to drag onto your emulator, add that folder to the .gitignore so Git doesn't try to upload gigabytes of music:
+
+
 Tech Stack & Architecture
 Language: Kotlin
 
